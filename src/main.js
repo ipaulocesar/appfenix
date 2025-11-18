@@ -53,7 +53,8 @@ function formatPhone(value) {
     parts.push('(' + digits.substring(0, Math.min(2, digits.length)));
     if (digits.length >= 3) {
       parts[0] += ') ';
-      const middleEnd = digits.length > 6 ? 7 : digits.length;
+      const hasElevenDigits = digits.length === 11;
+      const middleEnd = hasElevenDigits ? 7 : Math.min(6, digits.length);
       const middle = digits.substring(2, middleEnd);
       const end = digits.substring(middleEnd);
       if (middle) {
