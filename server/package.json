@@ -1,0 +1,10 @@
+{
+  "name": "appfenix-server",
+  "version": "1.0.0",
+  "description": "Servidor mínimo em Node.js para validar login e servir o front estático",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}
